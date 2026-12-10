@@ -1,5 +1,5 @@
 # Jogo Meros 2D - Fase Manguezal
-Jogo 2D Merinha – Jornada até o mar.\
+Jogo 2D Merinha – Jornada até o mar\
 Disponível em: https://merosdobrasil.org/jogo-merinha-jornada-ate-o-mar/ \
 Desenvolvido pelos alunos do Curso Técnico em Programação de Jogos Digitais do IFPR Campus Curitiba no ano de 2025.
 
