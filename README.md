@@ -1,5 +1,6 @@
 # Jogo Meros 2D - Fase Manguezal
-Ambiente imersivo interativo do peixe mero utilizando realidade virtual (virtual reality - VR).\
+Jogo 2D Merinha – Jornada até o mar.\
+Disponível em: https://merosdobrasil.org/jogo-merinha-jornada-ate-o-mar/ \
 Desenvolvido pelos alunos do Curso Técnico em Programação de Jogos Digitais do IFPR Campus Curitiba no ano de 2025.
 
 # Autores
