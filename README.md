@@ -6,7 +6,7 @@ Desenvolvido pelos alunos do Curso Técnico em Programação de Jogos Digitais d
 Ariadny Katllen Lopes Bueno Vieira\
 David Carvalho Raymundo de Oliveira\
 Henrique Maia Staff\
-Sarah Evelin de Moraes Cavalcante\
+Sarah Evelin de Moraes Cavalcante
 
 
 # Orientação
